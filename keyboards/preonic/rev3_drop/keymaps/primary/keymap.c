@@ -49,17 +49,18 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [3] = LAYOUT_ortho_5x12(
         // macOS home/end
         KC_ESC , KC_F1 , KC_F2 , KC_F3 , KC_F4 , KC_F5 , KC_F6 , ___x   , ___x   , LGUI(KC_LEFT), LGUI(KC_RGHT), KC_PSCR,
+        KC_TAB , KC_F7 , KC_F8 , KC_F9 , KC_F10, KC_F11, KC_F12, KC_PIPE, KC_PLUS, KC_LCBR      , KC_RCBR      , ___x,
+        KC_BSPC, KC_F13, KC_F14, KC_F15, KC_F16, KC_F17, KC_F18, KC_BSLS, KC_EQL , KC_LBRC      , KC_RBRC      , ___x,
+        ___v   , KC_F19, KC_F20, KC_F21, KC_F22, KC_F23, KC_F24, ___x   , ___x   , ___x         , ___x         , ___x,
+        ___v   , ___v  , ___v  , ___v  , MO(5) , ___v  , ___v  , ___v   , ___x   , ___x         , ___x         , ___x
+    ),
+    [4] = LAYOUT_ortho_5x12(
+        // linux/win home/end
+        KC_ESC , KC_F1 , KC_F2 , KC_F3 , KC_F4 , KC_F5 , KC_F6 , ___x   , ___x   , KC_HOME, KC_END , KC_PSCR,
         KC_TAB , KC_F7 , KC_F8 , KC_F9 , KC_F10, KC_F11, KC_F12, KC_PIPE, KC_PLUS, KC_LCBR, KC_RCBR, ___x   ,
         KC_BSPC, KC_F13, KC_F14, KC_F15, KC_F16, KC_F17, KC_F18, KC_BSLS, KC_EQL , KC_LBRC, KC_RBRC, ___x   ,
         ___v   , KC_F19, KC_F20, KC_F21, KC_F22, KC_F23, KC_F24, ___x   , ___x   , ___x   , ___x   , ___x   ,
         ___v   , ___v  , ___v  , ___v  , MO(5) , ___v  , ___v  , ___v   , ___x   , ___x   , ___x   , ___x
-    ),
-    [4] = LAYOUT_ortho_5x12(
-          ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v, KC_HOME, KC_END,  ___v,
-          ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,    ___v,   ___v,  ___v,
-          ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,    ___v,   ___v,  ___v,
-          ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,    ___v,   ___v,  ___v,
-          ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,  ___v,    ___v,   ___v,  ___v
     ),
     [5] = LAYOUT_ortho_5x12(
         QK_BOOT, DF(0)   , DF(1)   , ___x, ___x, ___x  , ___x  , ___x, ___x, ___x, ___x, ___x,
